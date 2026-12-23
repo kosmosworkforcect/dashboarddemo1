@@ -42,6 +42,10 @@
 				<h4>Accountability</h4>
 				<script>makeGauge(document.getElementById('gauge5'), 'HEALTH SCORE', 86);</script>
 			</div>
+			<div class="card" id="gauge6" style="width: 200px; text-align: center;" onclick="document.getElementById('underconstruction').showModal()">
+				<h4>Change acceptance</h4>
+				<script>makeGauge(document.getElementById('gauge5'), 'HEALTH SCORE', 75);</script>
+			</div>
 			<div class="card" style="width: 200px; text-align: center;" onclick="document.getElementById('underconstruction').showModal()">
 				<h4>Gaps before</h4>
 				<script>getAnimatedThermometerSVG(92, 168);</script>
@@ -51,27 +55,27 @@
 				<script>getAnimatedThermometerSVG(9, 168);</script>
 			</div>
 			<div class="card" style="width: 452px;">
-				<h4> My Team</h4>
+				<h4>Survey Results</h4>
 				<table>
 					<tr onclick="window.location.href='team.html'">
-						<td>Employees</td><td>13</td>
+						<td>Participants</td><td>10</td>
 						<td></td>
 					</tr>
 					<tr onclick="document.getElementById('underconstruction').showModal()">
-						<td>Ready for promotion</td><td>6</td>
-						<td><script>document.write(sparkLine(44));</script></td>
+						<td>Completed survey 1</td><td>8</td>
+						<td><script>document.write(sparkLine(80));</script></td>
 					</tr>
 					<tr onclick="document.getElementById('underconstruction').showModal()">
-						<td>Ready for outside opportunity</td><td>3</td>
-						<td><script>document.write(sparkLine(26));</script></td>
+						<td>Completed survey 2</td><td>7</td>
+						<td><script>document.write(sparkLine(70));</script></td>
 					</tr>
 					<tr>
-						<td>Training goals met</td><td>10</td>
+						<td>Completed survey 3</td><td>7</td>
 						<td><script>document.write(sparkLine(74));</script></td>
 					</tr>
 					<tr onclick="document.getElementById('underconstruction').showModal()">
-						<td>Development tasks met</td><td>9</td>
-						<td><script>document.write(sparkLine(67));</script></td>
+						<td>Completed all sessions</td><td>9</td>
+						<td><script>document.write(sparkLine(90));</script></td>
 					</tr>
 				</table>
 			</div>
